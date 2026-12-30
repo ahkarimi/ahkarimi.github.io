@@ -6,6 +6,7 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Amir
 middle_name: Hossein
 last_name: Karimi
+name_fa: امیرحسین کریمی
 email: karimi.academia@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Amir Hossein Karimi is an AI engineer at Mofid Securities working on Persian NLP, search, multimodal dialogue and language models that use tools.

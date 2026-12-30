@@ -1,5 +1,6 @@
 ---
 layout: page
+seo_title: HPT4Rec | Session-Based Recommender Systems | Amir Hossein Karimi
 title: HPT4Rec
 description: Automated hyperparameter tuning for session-based recommender systems.
 # img: assets/img/3.jpg

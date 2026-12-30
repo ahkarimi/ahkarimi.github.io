@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Projects
+seo_title: Persian NLP and AI Projects | Amir Hossein Karimi
 permalink: /projects/
 description: Applied AI projects in financial services, Persian search, speech recognition and multimodal dialogue.
 nav: true

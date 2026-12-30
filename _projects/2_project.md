@@ -1,5 +1,6 @@
 ---
 layout: page
+seo_title: Persian ATIS | Intent Detection and Slot Filling | Amir Hossein Karimi
 title: Persian ATIS
 description: A Persian benchmark for joint intent detection and slot filling.
 # img: assets/img/3.jpg

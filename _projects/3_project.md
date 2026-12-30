@@ -1,5 +1,6 @@
 ---
 layout: page
+seo_title: Topic Modeling for Persian Tweets | Amir Hossein Karimi
 title: Persian Tweet Topic Modeling
 description: Comparing topic models for short Persian texts on social media.
 # img: assets/img/3.jpg
