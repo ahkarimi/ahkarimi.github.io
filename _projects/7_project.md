@@ -1,16 +1,12 @@
 ---
 layout: page
-title: Language Model Training from Scratch
-description: 2023-05
+title: Training a Persian Language Model
+description: Training DeBERTa from scratch for text classification with thousands of labels.
 # img: assets/img/3.jpg
 importance: 7
 category: Work
 ---
 
-Most of our tasks at work revolved around **text classification**, but BERT wasn’t always sufficient, especially when dealing with over 2,000 labels. Additionally, the data used to train BERT was becoming outdated, and language evolves constantly. We needed a new model to better classify text and address our needs.
+Our Persian text classification tasks spanned more than 2,000 labels, and the language in our training corpus was becoming dated. We chose to train a DeBERTa model from scratch.
 
-
-We chose DeBERTa, one of the top models in benchmarks like SuperGLUE. DeBERTa uses an efficient training method inspired by ELECTRA’s Replaced Token Detection (RTD), involving a generator to corrupt tokens and a discriminator to identify them.
-
-
-What this project taught me was the crucial role of data in training language models. I knew data was important, but I gained a deeper understanding of how diverse data from various domains, preprocessing, and tokenizer training can significantly impact model performance. I also dove deeper into transformer architectures and their underlying mechanisms.
+The work included preparing text from multiple domains and training a tokenizer. We used replaced token detection, where a generator substitutes tokens and a discriminator learns to identify the substitutions.

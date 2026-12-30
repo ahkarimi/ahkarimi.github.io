@@ -6,9 +6,9 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Amir
 middle_name: Hossein
 last_name: Karimi
-email: amirhk9797 at gmail dot com
+email: karimi.academia@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  My personal website.
+  Amir Hossein Karimi is an AI engineer at Mofid Securities working on Persian NLP, search, multimodal dialogue and language models that use tools.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a>.
   
@@ -61,9 +61,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: /assets/img/prof_pic.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Social integration
@@ -129,8 +129,8 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: Amir's Blog # blog_name will be displayed in your blog page
-blog_description: My Thoughts on Tech
+blog_name: AI Engineering Notes # blog_name will be displayed in your blog page
+blog_description: Persian NLP, retrieval and lessons from production systems
 permalink: /blog/:year/:title/
 lsi: true # produce an index for related posts
 
@@ -287,8 +287,8 @@ jekyll-archives:
     tag: "/blog/tag/:name/"
     category: "/blog/category/:name/"
 
-display_tags: ["AI", "NLP", "LLMs", "Chatbot"] # these tags will be displayed on the front page of your blog
-display_categories: ["blockquotes"] # these categories will be displayed on the front page of your blog
+display_tags: ["rag", "production", "text_cleaning", "ai_ethics"] # these tags will be displayed on the front page of your blog
+display_categories: ["AI", "NLP"] # these categories will be displayed on the front page of your blog
 
 # -----------------------------------------------------------------------------
 # Jekyll Scholar

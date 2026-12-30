@@ -2,23 +2,20 @@
 layout: about
 title: About
 permalink: /
-subtitle: AI Researcher | NLP Engineer | Passionate About Helping Machines Understand Humans
-
+seo_title: Amir Hossein Karimi | AI Engineer & Persian NLP Researcher
+subtitle: AI Engineer at Mofid Securities · Persian NLP and Information Retrieval
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p></p>
-
-
-news: false # includes a list of news items
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+  image_circular: false
+selected_papers: true
+social: true
 ---
 
-My research is centered around developing innovative techniques that enable machines to understand and analyze `human communication` in `multimodal contexts`. I am particularly focused on creating `machine learning models` and algorithms capable of processing multiple modalities, such as text and visual inputs, with precision.
+I build AI systems that find information and use it to answer questions. At **Mofid Securities**, I work on financial assistants and time series forecasting. One of my first changes to our assistant was to let it answer directly from tool results. Removing a second generation step [cut token use by about 30%]({{ '/projects/financial-ai-assistant/' | relative_url }}).
 
-I have had the privilege of working extensively with `large language models`, contributing both to their `development` and `real-world applications`. While I continue to explore their architecture and potential, my work has also been geared towards implementing these models in practical settings, where they help solve complex challenges and drive meaningful business outcomes.
+My work in **Persian natural language processing** spans search and conversation. At Technolife, I [compared keyword, dense and hybrid search]({{ '/projects/persian-product-search/' | relative_url }}) for Persian product queries. Before that, I led research on three chatbots at Amerandish that together handled more than 200,000 conversations a month.
 
-In addition, I am passionate about exploring areas like `sentiment analysis`, `topic modeling`, and `opinion mining`. My goal is to apply these techniques to `social media data`, enabling deeper insights into public opinion, consumer behavior, and the dynamics of information spread across digital platforms.
+I earned my MSc in Computer Science at **Amirkabir University of Technology**. My [master’s thesis]({{ '/projects/multimodal-dialogue/' | relative_url }}) explored how a dialogue model can use both an image and earlier turns in a conversation. I also helped release [Persian ATIS]({{ '/projects/2_project/' | relative_url }}), a benchmark for understanding what people ask for in Persian.
+
+[View my CV]({{ '/cv/' | relative_url }}) · [Explore projects]({{ '/projects/' | relative_url }}) · [Read publications]({{ '/publications/' | relative_url }})

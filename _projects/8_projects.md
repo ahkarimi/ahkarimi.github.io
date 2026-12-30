@@ -1,16 +1,12 @@
 ---
 layout: page
-title: Fixing ASR
-description: 2023-12
+title: Persian Speech Recognition
+description: Adapting a language model to specialist vocabulary and reducing transcription errors.
 # img: assets/img/3.jpg
 importance: 8
 category: Work
 ---
 
-At Amerandish, one of our key products is a Persian **ASR** system used by both individuals and businesses. Some business users, such as those in the pharmaceutical industry, required domain-specific ASR, especially for complex Persian medicine names.
+Persian medicine names were a challenge for Amerandish’s speech recognition system. We collected specialist text and used it to adapt the language model in our DeepSpeech2 pipeline.
 
-
-At the time, our ASR system was based on **DeepSpeech2**, which incorporates an acoustic model and a language model (LM). We fine-tuned the LM to improve its predictions within specific domains by scraping relevant texts and retraining the LM with domain-specific data.
-
-
-Additionally, we retrained the original LM after identifying output weaknesses. By eliminating typos in the text dataset and optimizing parameters in kenlm, we managed to **improve the word error rate by 20%**.
+We also revisited the general language model. Cleaning spelling errors from the corpus and tuning KenLM parameters reduced word error rate by **20%**.

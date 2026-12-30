@@ -2,6 +2,8 @@
 layout: default
 permalink: /blog/
 title: Blog
+seo_title: AI Engineering Blog | Amir Hossein Karimi
+description: Field notes on retrieval-augmented generation, speech recognition and AI accountability by Amir Hossein Karimi.
 nav: true
 nav_order: 1
 pagination:

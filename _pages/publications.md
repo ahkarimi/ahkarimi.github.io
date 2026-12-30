@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: Publications
-description: publications by categories in reversed chronological order.
+description: Journal articles, workshop papers and preprints on Persian language understanding, recommender systems and topic modeling.
 nav: true
 nav_order: 2
 ---

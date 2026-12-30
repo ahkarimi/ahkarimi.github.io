@@ -1,11 +1,11 @@
 ---
 layout: post
-title: RAG Failed Me in Production — And Then I Understood Why Claude Code Abandoned It Too
+title: Why RAG Failed in Production and When to Use Agentic Search
 date: 2026-06-21 12:00:00
-description: RAG failed in production due to chunking, semantic gaps, and stale indexes. Even Claude Code abandoned it for agentic search.
+description: How chunk boundaries, vocabulary gaps and stale indexes affected retrieval in production, and when agentic search can help.
 tags: rag production
 categories: AI
-thumbnail: assets/img/blog/2025/rag-vs-agentic-search.png
+thumbnail: assets/img/blog/2026/rag-vs-agentic-search.png
 ---
 
 <div class="row mt-3">
@@ -17,7 +17,7 @@ thumbnail: assets/img/blog/2025/rag-vs-agentic-search.png
     RAG vs Agentic Search
 </div>
 
-# RAG Failed Me in Production — And Then I Understood Why Claude Code Abandoned It Too
+# Why RAG Failed in Production and When to Use Agentic Search
 
 I was confident. I had embeddings, a vector database, a clean retrieval pipeline, and a working demo. The system felt smart. Users asked questions in natural language, and it returned relevant chunks from a large document base.
 

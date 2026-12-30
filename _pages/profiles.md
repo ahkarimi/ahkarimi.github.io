@@ -1,4 +1,6 @@
 ---
+noindex: true
+sitemap: false
 layout: profiles
 permalink: /people/
 title: people

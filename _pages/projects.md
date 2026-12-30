@@ -2,7 +2,7 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Applied AI projects in financial services, Persian search, speech recognition and multimodal dialogue.
 nav: true
 nav_order: 3
 display_categories: [Work, University]

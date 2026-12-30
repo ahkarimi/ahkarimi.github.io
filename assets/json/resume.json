@@ -1,11 +1,11 @@
 {
   "basics": {
     "name": "Amir Hossein Karimi",
-    "label": "NLP Research Engineer",
+    "label": "AI Engineer and NLP Researcher",
     "image": "",
-    "email": "ahkarimi9797 at gmail.com",
+    "email": "karimi.academia@gmail.com",
     "phone": "",
-    "url": "",
+    "url": "https://ahkarimi.github.io/",
     "profiles": [
       {
         "network": "Linkedin",
@@ -14,6 +14,53 @@
       }
     ]
   },
+  "work": [
+    {
+      "name": "Mofid Securities",
+      "position": "AI Engineer",
+      "startDate": "2026-08",
+      "endDate": "",
+      "url": "https://bv.emofid.com/market",
+      "summary": "Reduced token use by about 30% by letting a financial assistant answer directly from tool results. Evaluated intraday forecasting with walk-forward validation.",
+      "highlights": []
+    },
+    {
+      "name": "Technolife",
+      "position": "AI Research and Development Engineer",
+      "startDate": "2025-11",
+      "endDate": "2026-08",
+      "url": "https://www.technolife.com/",
+      "summary": "Compared dense, sparse and hybrid retrieval against keyword search for Persian product queries. Fine-tuned a vision-language model to detect product damage in warehouse photos.",
+      "highlights": []
+    },
+    {
+      "name": "Amerandish Hooshmand",
+      "position": "NLP Research Engineer",
+      "startDate": "2021-12",
+      "endDate": "2025-10",
+      "url": "https://amerandish.com/?lang=en",
+      "summary": "Led research on three Persian chatbots handling over 200,000 conversations per month. Studied intent errors during language switching and evaluated FAQ retrieval.",
+      "highlights": []
+    },
+    {
+      "name": "PaperScore",
+      "position": "Research Engineer (part-time)",
+      "startDate": "2023-03",
+      "endDate": "2024-03",
+      "url": "https://paperscore.org/",
+      "summary": "Compared language models and classical methods for scientific claim verification. Studied how automated peer-review assessments differed from expert judgments.",
+      "highlights": []
+    },
+    {
+      "name": "Amirkabir University of Technology",
+      "position": "Research Assistant",
+      "startDate": "2021-02",
+      "endDate": "2022-10",
+      "url": "https://aut.ac.ir/",
+      "summary": "Helped release Persian ATIS at NLPIC and contributed to an open-source toolkit for short-text topic modeling at the Data Science Lab.",
+      "highlights": []
+    }
+  ],
   "education": [
     {
       "institution": "Amirkabir University of Technology (Tehran Polytechnic)",
@@ -23,136 +70,82 @@
       "studyType": "M.Sc.",
       "startDate": "2020-09-01",
       "endDate": "2022-10-01",
-      "courses": ["Thesis Topic: Multimodal Task‑Oriented Dialogue System", "Supervisor: Dr. Mohammad Akbari"]
+      "courses": [
+        "Thesis: Multimodal Task-Oriented Dialogue Systems",
+        "Supervisor: Dr. Mohammad Akbari"
+      ]
     },
     {
-        "institution": "Institute for Advanced Studies in Basic Sciences (IASBS)",
-        "location": "Zanjan, Iran",
-        "url": "https://iasbs.ac.ir/",
-        "area": "Information Technology",
-        "studyType": "B.Sc.",
-        "startDate": "2015-09-01",
-        "endDate": "2020-06-01",
-        "courses": ["Thesis Topic: Box Office forecasting using machine learning algorithms", "Supervisor: Dr. Mohammad Reza Faraji"]
-      }
+      "institution": "Institute for Advanced Studies in Basic Sciences (IASBS)",
+      "location": "Zanjan, Iran",
+      "url": "https://iasbs.ac.ir/",
+      "area": "Information Technology",
+      "studyType": "B.Sc.",
+      "startDate": "2015-09-01",
+      "endDate": "2020-09-01",
+      "courses": [
+        "Thesis Topic: Box Office forecasting using machine learning algorithms",
+        "Supervisor: Dr. Mohammad Reza Faraji"
+      ]
+    }
   ],
-  "work": [
+  "publications": [
     {
-      "name": "Amerandish Hooshmand Co.",
-      "position": "Research Engineer ‑ Full Time",
-      "url": "https://amerandish.com/?lang=en",
-      "startDate": "2021-12-01",
-      "endDate": "Present",
-      "summary": "Key responsibilities: Training language models for various subtasks, identifying opportunities for model improvement, and developing tools for our dialogue system.",
-      "highlights": []
+      "name": "A Persian Benchmark for Joint Intent Detection and Slot Filling",
+      "releaseDate": "2026",
+      "publisher": "AUT Journal of Mathematics and Computing, 7(4)",
+      "url": "https://doi.org/10.22060/AJMC.2025.23058.1225"
     },
     {
-        "name": "PaperScore",
-        "position": "Research Engineer ‑ Part Time",
-        "url": "https://paperscore.org/",
-        "startDate": "2023-03-01",
-        "endDate": "2024-04-01",
-        "summary": "Key responsibilities: Conducting research and developing models for text grading methods and for identifying and assessing claims in scientific texts.",
-        "highlights": []
-      }
+      "name": "HPT4Rec: AutoML-based Hyperparameter Self-Tuning Framework for Session-based Recommender Systems",
+      "releaseDate": "2023",
+      "publisher": "GI Workshop on Foundations of Databases",
+      "url": "https://ceur-ws.org/Vol-3714/paper2.pdf"
+    },
+    {
+      "name": "Comparative Analysis of Topic Modeling Algorithms for Short Texts in Persian Tweets",
+      "releaseDate": "2023",
+      "publisher": "Research Square preprint",
+      "url": "https://doi.org/10.21203/rs.3.rs-3144693/v1"
+    }
   ],
- 
   "skills": [
     {
-      "name": "Programming Languages",
-      "level": "Master",
-      "icon": "fa-solid fa-hashtag",
+      "name": "Methods",
       "keywords": [
-        "Python (+5 years of consistent use in core academic and professional NLP/AI projects.)",
-        "R (1 year of use for a data-intensive B.Sc. thesis)",
-        "C++ (basic)",
-        "Bash Scripting (basic)"
+        "Hybrid retrieval",
+        "LLM agents",
+        "Multimodal learning",
+        "Time series forecasting"
       ]
     },
     {
-      "name": "AI & Machine Learning",
-      "level": "Master",
-      "icon": "fa-solid fa-hashtag",
+      "name": "Tools",
       "keywords": [
-        "PyTorch (+3 years of application in core research (M.Sc. thesis) and professional roles.)",
-        "Hugging Face (Central to professional roles at Amerandish and PaperScore for transformer models.)",
-        "Scikit-learn (Implied as a standard tool for ML tasks throughout 4+ years of Python experience.)",
-        "Transformers (Core technology used in both professional roles for classification and extraction.)",
-        "Model Fine-Tuning (A core activity when working with pre-trained transformer models.)",
-        "Prompt Engineering (Explicitly listed technology used in a professional role.)",
-        "Hyperparameter Tuning (A standard and necessary part of developing high-performing models.)"
-      ]
-    },
-    {
-      "name": "Data Science & NLP",
-      "level": "Master",
-      "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Data Analysis (A core component of all research and professional roles.)",
-        "Text Classification (Key responsibility at Amerandish and PaperScore.)",
-        "Information Extraction (Key responsibility at Amerandish and PaperScore.)",
-        "NLP Pipelines (Developed and optimized end-to-end workflows at Amerandish.)",
-        "Semantic Enrichment (Implied through work with multimodal systems and claim verification.)"
-      ]
-    },
-    {
-      "name": "MLOps & Deployment",
-      "level": "Master",
-      "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "API Development (FastAPI, Basic knowledge of serving models)",
-        "Docker (Experience in containerizing applications for reproducible research and deployment.)",
-        "Linux (Standard operating system for development and deployment in AI/ML fields.)",
-        "CI/CD (Basic understanding of Github Actions)",
-        "Celery (Basic knowledge of using distributed task queues for asynchronous processing.)",
-        "Kafka (Basic knowledge of event streaming platforms for handling real-time data pipelines.)"
-      ]
-    },
-    {
-      "name": " Developer & Research Tools",
-      "level": "Master",
-      "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Git & GitHub (Essential version control tool for collaborative and professional software development.)",
-        "Jira (Common tool for project management in professional software environments.)",
-        "LaTeX (Standard for academic writing and publications.)",
-        "EndNote (Standard tool for reference management in a research context.)"
+        "Python",
+        "PyTorch",
+        "Hugging Face",
+        "Sentence Transformers",
+        "scikit-learn"
       ]
     }
   ],
   "languages": [
     {
-      "language": "English",
-      "fluency": "CEFR: C2 Proficient",
-      "icon": ""
-    },
-    {
       "language": "Persian",
-      "fluency": "Native",
-      "icon": ""
+      "fluency": "Native"
     },
     {
       "language": "Azeri",
-      "fluency": "Native",
-      "icon": ""
-    }
-  ],
- 
-  "references": [
-    {
-      "name": "Dr. Mohammad Akbari",
-      "icon": "fa-solid fa-thumbtack",
-      "reference": "Assistant Professor, Computer Science Department, Amirkabir University of Technology, Tehran, Iran"
+      "fluency": "Native"
     },
     {
-      "name": "Dr. Ali Mohades",
-      "icon": "fa-solid fa-thumbtack",
-      "reference": "Associate Professor, Computer Science Department, Amirkabir University of Technology, Tehran, Iran"
+      "language": "English",
+      "fluency": "Fluent"
     },
     {
-      "name": "Dr. Mohammadreza Faraji",
-      "icon": "fa-solid fa-thumbtack",
-      "reference": "Postdoctoral Researcher, Computer Science Department, Utah State University, Utah, United States"
+      "language": "German",
+      "fluency": "A1"
     }
   ]
 }
