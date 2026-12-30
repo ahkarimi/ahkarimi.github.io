@@ -2,30 +2,22 @@
 layout: post
 title: Why RAG Failed in Production and When to Use Agentic Search
 date: 2026-06-21 12:00:00
-description: How chunk boundaries, vocabulary gaps and stale indexes affected retrieval in production, and when agentic search can help.
+description: A production RAG system missed answers because of split tables, vocabulary gaps and stale indexes. Here’s when I’d try agentic search instead.
 tags: rag production
+seo_title: RAG vs. Agentic Search in Production | Amir Hossein Karimi
 categories: AI
-thumbnail: assets/img/blog/2026/rag-vs-agentic-search.png
+thumbnail: assets/img/blog/2026/orbital-star-trails.jpg
+thumbnail_alt: Blue star trails above Earth’s horizon and streaks of city light below
 ---
 
-<div class="row mt-3">
-    <div class="col-12 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/blog/2026/rag-vs-agentic-search.png" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    RAG vs Agentic Search
-</div>
+{% include figure.liquid loading="eager" path=page.thumbnail alt=page.thumbnail_alt class="img-fluid rounded z-depth-1" %}
+<div class="caption">Star trails and city lights in a composite from the International Space Station. <a href="https://commons.wikimedia.org/wiki/File:International_Space_Station_star_trails_-_JSC2012E039800.jpg">Don Pettit / NASA, JSC2012E039800</a> (public domain).</div>
 
-# Why RAG Failed in Production and When to Use Agentic Search
+My retrieval-augmented generation (RAG) demo worked. I had embeddings, a vector database and a clean set of documents. Then a user could ask a perfectly reasonable question and get a passage about almost the right thing. That was harder to catch than an empty result.
 
-I was confident. I had embeddings, a vector database, a clean retrieval pipeline, and a working demo. The system felt smart. Users asked questions in natural language, and it returned relevant chunks from a large document base.
+I started looking at what the model had actually retrieved. Three failures kept coming up.
 
-Then we went to production.
-
----
-
-## What Actually Happened
+## Vocabulary gaps, split tables and stale indexes
 
 The first cracks showed up quietly. Users would ask something completely reasonable — using a slightly different word, or an industry term we hadn't seen in our test set — and the retrieval would come back with something adjacent but wrong. Close enough to look right, but not actually what they needed.
 
@@ -39,37 +31,23 @@ Three problems, all painful:
 
 **Semantic gap is real and hard to close.** Embedding models are good, but they're not mind readers. When a user's vocabulary doesn't match the vocabulary in your documents, similarity search returns things that feel related but aren't.
 
-**RAG is static by nature.** It's excellent for stable knowledge. But the moment your data is alive — changing, updating, expanding — your index starts drifting from reality.
+**Our index lagged behind the documents.** A useful test is to update one fact in a source document and measure how long it takes before a query returns the new version.
 
 ---
 
-## Then I Saw What Claude Code Did
+## How agentic search changes retrieval
 
-Around the time I was debugging all of this, I came across a Hacker News comment from Boris Cherny, the creator of Claude Code. He mentioned that early versions of Claude Code actually used RAG with a local vector database. They tried it. They tested it. And then they dropped it.
+In a [2025 discussion of Claude Code](https://news.ycombinator.com/item?id=43163488), Boris Cherny described how agentic search performed better in the team’s tests for their coding tasks. I was curious about what would happen if I gave my system the same freedom to decide where to look next.
 
-His explanation was refreshingly honest: agentic search — using tools like `grep`, `glob`, and `find` to explore the codebase on demand — outperformed RAG. By a lot. And it surprised them too.
+Consider a question about where a configuration value comes from. An agent can search for the exact key, inspect the surrounding code and follow an import to the file that defines the default. Each result informs the next search. A single similarity query has to anticipate that whole path.
 
-The reasons made immediate sense to me:
+## Is agentic search a form of RAG?
 
-- `grep` finds exactly what's there. Embeddings introduce fuzzy matches that sometimes help and sometimes mislead.
-- A pre-built index drifts. Code changes constantly during active development, so any index built yesterday is already slightly wrong today.
-- No index means no setup, no maintenance, and no data leaving the machine for embedding computation.
+An agent that retrieves evidence and uses it to generate an answer still fits the broad idea of retrieval-augmented generation. The choice I face is whether to search a prebuilt index, explore the source directly, or combine the two.
 
-Reading that, I felt strangely relieved. Not because my failures were excused, but because even a team at Anthropic — with far more resources than I had — hit the same wall and made the same pivot.
+For an exact key, I’d start with a literal search. For a conceptual question like “Where does authentication happen?”, I’d want semantic retrieval as well. I explored a similar trade-off when [comparing keyword and hybrid search for Persian products]({{ '/projects/persian-product-search/' | relative_url }}).
 
----
-
-## But It's Worth Being Precise Here
-
-There's a framing thing worth noting. If you go back to the original definition of RAG — a mechanism that retrieves external information and uses it to generate a response — then agentic search *is* a form of RAG. Claude Code retrieves context; it just does it through filesystem exploration instead of vector similarity.
-
-What was actually abandoned was what most engineers mean when they say "RAG" in practice: embeddings, vector database, pre-built index, similarity search. The retrieve-then-generate philosophy stayed. The infrastructure around it was replaced.
-
-And agentic search has its own limits. Ask Claude Code a conceptual question — "where does authentication happen in this codebase?" — and it's limited to literal string matching and file-by-file exploration. It can struggle with questions that require semantic understanding rather than exact lookup. Cursor, for instance, still uses vector embeddings precisely because of this gap.
-
----
-
-## What I'm Still Thinking About
+## When I’d choose each approach
 
 I don't think RAG is dead. I think most of us — myself included — underestimated how much the surrounding system matters. Chunking strategy, index freshness, evaluation loops, feedback mechanisms. The model is often the least of your problems.
 
