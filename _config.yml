@@ -259,6 +259,10 @@ plugins:
 # Sitemap settings
 defaults:
   - scope:
+      path: "_projects/financial-ai-assistant.md"
+    values:
+      seo_title: Financial AI Assistant at Mofid Securities | Amir Hossein Karimi
+  - scope:
       path: "assets"
     values:
       sitemap: false

@@ -1,5 +1,6 @@
 ---
 layout: page
+seo_title: Multimodal Dialogue with CLIP and GPT-2 | Amir Hossein Karimi
 title: Multimodal Task-Oriented Dialogue
 description: Combining CLIP and GPT-2 to generate responses from images and conversation history.
 importance: 0

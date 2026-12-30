@@ -502,7 +502,8 @@ footer.sticky-bottom {
 
   h1 {
     color: var(--global-theme-color);
-    font-size: 5rem;
+    font-size: clamp(2rem, 9vw, 5rem);
+    overflow-wrap: anywhere;
   }
 }
 

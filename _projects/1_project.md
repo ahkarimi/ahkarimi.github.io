@@ -1,5 +1,6 @@
 ---
 layout: page
+seo_title: Municipal Chatbot for Classifying Resident Reports | Amir Hossein Karimi
 title: Municipal Services Chatbot
 description: Classifying residents’ reports of urban issues for municipal services.
 # img: assets/img/12.jpg

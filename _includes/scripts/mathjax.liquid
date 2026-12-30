@@ -1,3 +1,4 @@
+{% if page.math or content contains 'math/tex' or content contains '\(' or content contains '\[' or content contains '$$' %}
 {% if site.enable_math %}
   {% unless page.pseudocode %}
     <!-- MathJax -->
@@ -22,4 +23,5 @@
       crossorigin="anonymous"
     ></script>
   {% endunless %}
+{% endif %}
 {% endif %}

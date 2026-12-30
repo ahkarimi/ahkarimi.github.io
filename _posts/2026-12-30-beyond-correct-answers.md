@@ -12,7 +12,7 @@ thumbnail_alt: A thin band of blue atmosphere above the orange glow of sunset al
 
 *What does it mean for a language model to know something?*
 
-{% include figure.liquid loading="eager" path=page.thumbnail alt=page.thumbnail_alt class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="eager" width=1280 height=852 sizes="(min-width: 930px) 900px, 95vw" path=page.thumbnail alt=page.thumbnail_alt class="img-fluid rounded z-depth-1" %}
 <div class="caption">Sunset over the South Atlantic. <a href="https://commons.wikimedia.org/wiki/File:Fiery_South_Atlantic_Sunset.jpg">NASA, ISS049-E-49442</a> (public domain).</div>
 
 ## A question I thought the model should know

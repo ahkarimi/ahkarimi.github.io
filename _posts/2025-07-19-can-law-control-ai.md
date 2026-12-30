@@ -11,7 +11,7 @@ thumbnail: assets/img/blog/2025/europe-at-night.jpg
 thumbnail_alt: City lights across southeastern Europe beneath a thin green horizon
 ---
 
-{% include figure.liquid loading="eager" path=page.thumbnail alt=page.thumbnail_alt class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="eager" width=1280 height=852 sizes="(min-width: 930px) 900px, 95vw" path=page.thumbnail alt=page.thumbnail_alt class="img-fluid rounded z-depth-1" %}
 <div class="caption">Southeastern Europe at night. <a href="https://commons.wikimedia.org/wiki/File:ISS-45_south_east_Europe_at_night.jpg">NASA, ISS045-E-176195</a> (public domain).</div>
 
 ## 1. Who makes the decision?

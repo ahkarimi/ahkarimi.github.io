@@ -6,7 +6,7 @@
     });
   </script>
 {% endif %}
-{% if site.enable_medium_zoom %}
+{% if site.enable_medium_zoom and content contains 'data-zoomable' %}
   <!-- Medium Zoom JS -->
   <script
     defer

@@ -10,7 +10,7 @@ thumbnail: assets/img/blog/2026/orbital-star-trails.jpg
 thumbnail_alt: Blue star trails above Earth’s horizon and streaks of city light below
 ---
 
-{% include figure.liquid loading="eager" path=page.thumbnail alt=page.thumbnail_alt class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="eager" width=1280 height=852 sizes="(min-width: 930px) 900px, 95vw" path=page.thumbnail alt=page.thumbnail_alt class="img-fluid rounded z-depth-1" %}
 <div class="caption">Star trails and city lights in a composite from the International Space Station. <a href="https://commons.wikimedia.org/wiki/File:International_Space_Station_star_trails_-_JSC2012E039800.jpg">Don Pettit / NASA, JSC2012E039800</a> (public domain).</div>
 
 My retrieval-augmented generation (RAG) demo worked. I had embeddings, a vector database and a clean set of documents. Then a user could ask a perfectly reasonable question and get a passage about almost the right thing. That was harder to catch than an empty result.

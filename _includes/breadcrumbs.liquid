@@ -1,0 +1,29 @@
+{% if page.collection == 'projects' %}
+  {% assign section_title = 'Projects' %}
+  {% assign section_path = '/projects/' %}
+{% else %}
+  {% assign section_title = 'Blog' %}
+  {% assign section_path = '/blog/' %}
+{% endif %}
+{% assign crumb_title = page.title %}
+{% if page.layout == 'archive-year' %}
+  {% assign crumb_title = page.date | date: '%Y' %}
+{% endif %}
+<nav aria-label="Breadcrumb" class="small mb-3">
+  <ol class="list-inline mb-0" itemscope itemtype="https://schema.org/BreadcrumbList">
+    <li class="list-inline-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a itemprop="item" href="{{ '/' | relative_url }}"><span itemprop="name">Home</span></a>
+      <meta itemprop="position" content="1">
+    </li>
+    <li class="list-inline-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <span aria-hidden="true" class="mr-2">/</span>
+      <a itemprop="item" href="{{ section_path | relative_url }}"><span itemprop="name">{{ section_title }}</span></a>
+      <meta itemprop="position" content="2">
+    </li>
+    <li class="list-inline-item text-muted" aria-current="page" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <span aria-hidden="true" class="mr-2">/</span>
+      <span itemprop="name">{{ crumb_title | escape }}</span>
+      <meta itemprop="position" content="3">
+    </li>
+  </ol>
+</nav>

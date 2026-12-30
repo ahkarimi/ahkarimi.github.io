@@ -22,6 +22,9 @@
 
     <!-- Content -->
     <div class="container mt-5" role="main">
+      {% if page.collection == 'projects' or page.collection == 'posts' or page.layout contains 'archive-' %}
+        {% include breadcrumbs.liquid %}
+      {% endif %}
       {% if page.toc and page.toc.sidebar %}
         {% if page.toc.sidebar == 'right' %}
           <div class="row">

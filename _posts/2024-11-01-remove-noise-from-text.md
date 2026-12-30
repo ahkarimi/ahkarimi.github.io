@@ -10,7 +10,7 @@ thumbnail: assets/img/blog/2024/orbital-aurora.jpg
 thumbnail_alt: Green aurora above Earth’s cloud cover and scattered city lights
 ---
 
-{% include figure.liquid loading="eager" path=page.thumbnail alt=page.thumbnail_alt class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="eager" width=1280 height=852 sizes="(min-width: 930px) 900px, 95vw" path=page.thumbnail alt=page.thumbnail_alt class="img-fluid rounded z-depth-1" %}
 <div class="caption">An aurora over Earth at night. <a href="https://commons.wikimedia.org/wiki/File:Image_of_aurora_at_night_from_the_ISS_01.jpg">Scott Kelly / NASA, ISS046-E-15697</a> (public domain).</div>
 
 Take a call transcript that reads “Hi, uh, I aaa want to, um, order a pizza.” For an intent classifier, the words *order a pizza* matter most. A hesitation might matter a great deal to someone studying how people speak. The first decision is what the transcript will be used for.

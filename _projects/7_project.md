@@ -1,5 +1,6 @@
 ---
 layout: page
+seo_title: Training Persian DeBERTa for Text Classification | Amir Hossein Karimi
 title: Training a Persian Language Model
 description: Training DeBERTa from scratch for text classification with thousands of labels.
 # img: assets/img/3.jpg

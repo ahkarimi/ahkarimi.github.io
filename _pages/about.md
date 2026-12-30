@@ -12,7 +12,7 @@ selected_papers: true
 social: true
 ---
 
-I’m Amir Hossein Karimi, an AI engineer and NLP researcher. I build search and dialogue systems for Persian speakers. At **Mofid Securities**, I work on financial assistants and time series forecasting. One of my first changes to our assistant was to let it answer directly from tool results. Removing a second generation step [cut token use by about 30%]({{ '/projects/financial-ai-assistant/' | relative_url }}).
+I’m Amir Hossein Karimi, an AI engineer and NLP researcher. At **Mofid Securities**, I build a financial AI assistant that uses language models to answer questions about Iran’s capital markets. I also work on time series forecasting. One of my first changes to our assistant was to let it answer directly from tool results. Removing a second generation step [cut token use by about 30%]({{ '/projects/financial-ai-assistant/' | relative_url }}).
 
 My work in **Persian natural language processing** spans search and conversation. At Technolife, I [compared keyword, dense and hybrid search]({{ '/projects/persian-product-search/' | relative_url }}) for Persian product queries. Before that, I led research on three chatbots at Amerandish that together handled more than 200,000 conversations a month.
 

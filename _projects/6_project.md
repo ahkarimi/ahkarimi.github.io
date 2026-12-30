@@ -1,5 +1,6 @@
 ---
 layout: page
+seo_title: BERT Question Retrieval for a Telecom FAQ Chatbot | Amir Hossein Karimi
 title: Telecom FAQ Chatbot
 description: Retrieving answers to frequently asked questions for a mobile operator.
 # img: assets/img/3.jpg

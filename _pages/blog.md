@@ -64,7 +64,7 @@ pagination:
 
 <div class="container featured-posts">
 {% assign is_even = featured_posts.size | modulo: 2 %}
-<div class="row row-cols-{% if featured_posts.size <= 2 or is_even == 0 %}2{% else %}3{% endif %}">
+<div class="row row-cols-1 row-cols-md-{% if featured_posts.size <= 2 or is_even == 0 %}2{% else %}3{% endif %}">
 {% for post in featured_posts %}
 <div class="col mb-4">
 <a href="{{ post.url | relative_url }}">
@@ -175,7 +175,13 @@ pagination:
 </div>
 
   <div class="col-sm-3">
-    <img class="card-img" src="{{post.thumbnail | relative_url}}" style="object-fit: cover; height: 90%" alt="{{ post.thumbnail_alt | escape }}" loading="lazy">
+    <picture>
+      {% if site.imagemagick.enabled %}
+        {% assign thumb = post.thumbnail | remove: '.jpg' | relative_url %}
+        <source type="image/webp" srcset="{{ thumb }}-480.webp 480w, {{ thumb }}-800.webp 800w" sizes="(max-width: 575px) 95vw, (min-width: 930px) 210px, 25vw" />
+      {% endif %}
+      <img class="card-img" src="{{ post.thumbnail | relative_url }}" width="1280" height="852" style="object-fit: cover; height: auto" alt="{{ post.thumbnail_alt | escape }}" loading="lazy">
+    </picture>
   </div>
 </div>
 {% endif %}

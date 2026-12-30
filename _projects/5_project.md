@@ -1,5 +1,6 @@
 ---
 layout: page
+seo_title: Persian Sentiment Analysis with ParsBERT and PyTorch | Amir Hossein Karimi
 title: ParsBERT Sentiment Analysis
 description: Fine-tuning ParsBERT in PyTorch to classify sentiment in Persian text.
 # img: assets/img/3.jpg

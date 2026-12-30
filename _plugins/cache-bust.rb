@@ -30,7 +30,7 @@ module Jekyll
       end
 
       def file_contents
-        is_directory? ? file_content : directory_files_content
+        is_directory? ? file_content : File.read('assets/css/main.scss') + directory_files_content
       end
 
       def is_directory?
@@ -43,7 +43,7 @@ module Jekyll
     end
 
     def bust_css_cache(file_name)
-      CacheDigester.new(file_name: file_name, directory: 'assets/_sass').digest!
+      CacheDigester.new(file_name: file_name, directory: '_sass').digest!
     end
   end
 end
